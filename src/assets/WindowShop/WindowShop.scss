@@ -1,0 +1,225 @@
+.windowShop {
+    position: relative;
+    max-width: 1600px;
+    height: 810px;
+
+
+.windowShop img {
+    max-width: 1600px;  
+}
+
+.icon {
+    position: absolute;
+    display: flex;
+    gap: 10px;
+    top: 22px;
+    left: 160px;
+    
+    img {
+        width: 53px;
+        height: 53px;
+    }
+}
+}
+
+
+.partners-btn {
+    position: absolute;
+    top: 22px;
+    right: 155px;
+    width: 216px;
+    height: 46px;
+    border-radius: 5px;
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.phone {
+  position: absolute;
+  z-index: 1;
+  top: 202px;
+  left: 992px;
+  width: 340px;        
+  height: 697px;       
+  overflow: hidden;    
+}
+
+.phone img {
+  position: absolute;  
+  top: 0;
+  left: 0;             
+  width: 100%;         
+  height: auto;
+}
+
+.banner-stock {
+    position: absolute;
+    top: 275px;
+    left: 500px;
+    z-index: 2;
+     border: 2px solid #29D3D1;
+     width: 244px;
+     height: 40px;
+     background-color: #29D3D1; 
+     display: flex;
+     justify-content: center;
+     align-items: center;  
+     font-size: 16px; 
+}
+
+.stock {
+    color: white;
+}
+
+.banner-polygon {
+    position: absolute;
+    top: 315px;
+    left: 500px;
+}
+
+.shopguide-icon {
+    position: absolute;
+}
+.text-shop {
+    position: absolute;
+    top: 312px;
+    left: 268px;
+    color: white;
+    font-size: 76px; 
+}
+
+.img-download {
+    position: absolute;
+    width: 420px;
+    height: auto;
+    top: 405px;
+    left: 268px;
+}
+
+
+
+
+.btn-app {
+    position: absolute;
+    background: transparent;
+    top: 445px;
+    left: 268px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 224px;
+    height: 64px;
+    gap: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 1px solid white ;
+
+    img {
+        width: 34px;
+        height: 42px ;
+    }
+
+.btn-text {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        color: white;
+    }
+
+
+
+.btn-subtitle {
+        font-size: 13px;
+        opacity: 0.8;
+    }
+
+
+.btn-title {
+        font-size: 25px;
+        font-weight: bold;
+    }
+}
+
+
+.btn-play {
+    position: absolute;
+    background: transparent;
+    top: 445px;
+    left: 512px;
+    width: 224px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 1px solid white ;
+
+    img {
+        width: 34px;
+        height: 42px;
+    }
+
+    .btn-info {
+        display: flex;
+        flex-direction: column;
+        color: white;
+    }
+    .subtitle {
+        display: flex;
+        font-size: 13px;
+        color: white;
+    }
+    .text {
+        font-size: 25px;
+        font-weight: bold;
+        color: white;
+    }
+}
+
+.btn-down {
+    position: absolute;
+    top: 785px;
+    left: 662px;
+    right: 661px;
+    width: 277px;
+    height: 51px;
+    border-radius: 10px;
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    cursor: pointer;
+
+     img {                    
+        width: 27px;
+        height: 12px;   
+    }
+    
+    
+    .down-subtitle {
+        color:white;
+        font-size: 14px;
+        opacity: 0.8;
+        font-weight: bold;
+    }
+    
+    .down-title {
+        font-size: 14px;
+        font-weight: bold;
+        color: white;
+    }
+}
+
+
+
+
+
+
+
+
+
