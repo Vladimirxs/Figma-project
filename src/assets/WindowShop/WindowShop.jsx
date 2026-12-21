@@ -1,4 +1,5 @@
 import  './WindowShop.scss';
+import WindowInfo from "../WindowInfo/WindowInfo";
 
 
 function WindowShop() {
@@ -52,9 +53,8 @@ function WindowShop() {
                 <img src="block 1/Vector 1.png" alt="" />
                 <span className='down-title'>ВНИЗ</span>
             </button>
-
-
-
+            
+            <WindowInfo/>
         </div>
     )
 }

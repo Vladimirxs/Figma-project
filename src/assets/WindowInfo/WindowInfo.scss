@@ -1,0 +1,138 @@
+.windowinfo {
+    width: 1600px;
+    height: 446px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ 
+}
+
+.window-one {
+    width: 1290px;
+    height: 219px;
+    display: flex;           
+    gap: 20px;               
+    align-items: center; 
+}
+
+.like {
+    width: 300px;
+    height: 199px;
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+        
+
+    .like-photo {
+        width: 79px;
+        height: 70px;
+         margin-bottom: 40px;
+       
+    }
+}
+
+.info-one {
+  display: block;            
+  text-align: center;       
+  width: 100%;     
+   margin-bottom: 20px;  
+   font-weight: 700;          
+}
+
+.info-two {
+  display: block;            
+  text-align: center;       
+  width: 100%;     
+   margin-bottom: 20px;            
+}
+
+.window-two {
+   width: 300px;
+   height: 204px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+   .metka-photo {
+    width: 50px;
+    height: 75px;
+    margin-bottom: 40px;
+   }
+}
+
+.info-three {
+    display: block;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.info-four {
+    display: block;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.window-three {
+    width: 300px;
+    height: 215px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .messages-photo {
+        width: 66px;
+        height: 66px;
+        margin-bottom: 40px;
+    }
+}
+
+.info-five {
+    display: block;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+
+.info-six {
+    display: block;
+    text-align: center;
+    margin-bottom: 4px;
+}
+
+
+.window-four {
+    width: 300px;
+    height: 219px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .catalog-photo {
+        width: 54px;
+        height: 70px;
+        margin-bottom: 40px;
+    }
+}
+
+.info-seven {
+    display: block;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.info-eight {
+    display: block;
+    text-align: center;
+
+}
+
+
+
+
+
+
