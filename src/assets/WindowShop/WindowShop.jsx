@@ -23,7 +23,7 @@ function WindowShop() {
                 <span className='stock'>ТОЛЬКО ЛУЧШИЕ АКЦИИ</span>
             </div>
             <div className='banner-polygon'>
-                <img src="/block 1/Polygon 1.png" alt="" />
+                <img className="banner-img" src="/block 1/Polygon 1.png" alt="" />
             </div>
 
             <div className='shopguide-icon'>
@@ -52,13 +52,6 @@ function WindowShop() {
                 <img src="block 1/Vector 1.png" alt="" />
                 <span className='down-title'>ВНИЗ</span>
             </button>
-
-
-
-    
-
-            
-
 
 
 
