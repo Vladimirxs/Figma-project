@@ -5,7 +5,7 @@ import WindowInfo from "../WindowInfo/WindowInfo";
 function WindowShop() {
     return (
         <div className='windowShop'>
-            <img src="block 1/Layer 1 copy 1.png" alt="" />
+            <img  className='img-window'src="block 1/Layer 1 copy 1.png" alt="" />
             
             <div className='icon'>
                 <img src="block 1/Property 1=VK.png" alt="" />
