@@ -1,5 +1,5 @@
 import  './WindowShop.scss';
-import WindowInfo from "../WindowInfo/WindowInfo";
+//import WindowInfo from "../WindowInfo/WindowInfo";
 
 
 function WindowShop() {
@@ -23,9 +23,9 @@ function WindowShop() {
             <div className='banner-stock'>
                 <span className='stock'>ТОЛЬКО ЛУЧШИЕ АКЦИИ</span>
             </div>
-            <div className='banner-polygon'>
+            {/*<div className='banner-polygon'>
                 <img className="banner-img" src="/block 1/Polygon 1.png" alt="" />
-            </div>
+            </div>*/}
 
             <div className='shopguide-icon'>
                 <span className='text-shop'>SHOPGUIDE</span>
@@ -54,7 +54,7 @@ function WindowShop() {
                 <span className='down-title'>ВНИЗ</span>
             </button>
             
-            <WindowInfo/>
+            {/*<WindowInfo/>*/}
         </div>
     )
 }

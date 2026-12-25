@@ -1,6 +1,5 @@
 .windowinfo {
     width: 1600px;
-    height: 446px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -9,7 +8,6 @@
 
 .window-one {
     width: 1290px;
-    height: 219px;
     display: flex;           
     gap: 20px;               
     align-items: center; 
@@ -129,6 +127,25 @@
     display: block;
     text-align: center;
 
+}
+
+
+ @media (max-width: 768px) {
+    .windowinfo {
+    width: 390px;
+        
+    }
+}
+
+@media (max-width: 768px) {
+    .window-one {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 800px;
+        
+
+    }
 }
 
 
